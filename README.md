@@ -189,7 +189,7 @@
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=rakibul263&background=0B1437&border=E23636&stroke=1F4FBF&ring=E23636&fire=FFD166&currStreakNum=FFF4E0&sideNums=FFF4E0&currStreakLabel=8FB4FF&sideLabels=8FB4FF&dates=C7D6F5&border_radius=18&disable_animations=true" width="76%" alt="GitHub Contribution Streak" />
+<img src="https://streak-stats.demolab.com/?user=rakibul263&background=0B1437&border=E23636&stroke=1F4FBF&ring=E23636&fire=FFD166&currStreakNum=FFF4E0&sideNums=FFF4E0&currStreakLabel=8FB4FF&sideLabels=8FB4FF&dates=C7D6F5&border_radius=18" width="76%" alt="GitHub Contribution Streak" />
 
 <br/><br/>
 

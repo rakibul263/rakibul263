@@ -1,17 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-label="Thanks for visiting Rakibul Hasan&#x27;s GitHub Profile"><style>
-.run{animation:run 3.2s linear infinite}
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-label="Thanks for visiting Rakibul Hasan&#x27;s GitHub Profile"><style>
+.run{animation:run 2.8s linear infinite}
+.run-rev{animation:runRev 3.4s linear infinite}
+.run-fast{animation:run 1.7s linear infinite}
 @keyframes run{to{stroke-dashoffset:-40}}
-.run-slow{animation:run 5.5s linear infinite}
-.sway{animation:sway 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
-@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
-.bob{animation:bob 3.2s ease-in-out infinite}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes runRev{to{stroke-dashoffset:40}}
+
+.sway{animation:sway 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
+@keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+
+.rock{animation:rock 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.rock-rev{animation:rockRev 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes rock{0%,100%{transform:rotate(-16deg)}50%{transform:rotate(16deg)}}
+@keyframes rockRev{0%,100%{transform:rotate(16deg)}50%{transform:rotate(-16deg)}}
+
+.spin-slow{animation:spinSlow 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+
+.bob{animation:bob 3s ease-in-out infinite}
 .bob2{animation:bob2 3.8s ease-in-out infinite}
-@keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-.blink{animation:blink 4.4s infinite;transform-box:fill-box;transform-origin:center}
-@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
-.pulse{animation:pulse 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+.bob-sm{animation:bobSm 2.8s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+@keyframes bobSm{0%,100%{transform:translateY(0)}50%{transform:translateY(-3.5px)}}
+
+.nudge{animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+
+.blink{animation:blink 4.2s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,91%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+
+.pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.82)}}
+
+.ping{animation:ping 2.2s cubic-bezier(0,0,.2,1) infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ping{0%{transform:scale(1);opacity:.85}80%,100%{transform:scale(2.6);opacity:0}}
+
+.twinkle{animation:twinkle 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1.25)}}
+
+.web-breath{animation:webBreath 4.5s ease-in-out infinite}
+@keyframes webBreath{0%,100%{opacity:.7}50%{opacity:1}}
+
+.glow-breathe{animation:glowBreathe 3.2s ease-in-out infinite}
+@keyframes glowBreathe{0%,100%{opacity:.65}50%{opacity:1}}
+
+.steam1{animation:steam 2.6s ease-out infinite}
+.steam2{animation:steam 2.6s ease-out 1.3s infinite}
+@keyframes steam{0%{transform:translateY(4px);opacity:0}30%{opacity:.85}100%{transform:translateY(-14px);opacity:0}}
+
+.sheen{animation:sheen 5.5s ease-in-out infinite}
+.sheen-fast{animation:sheen 4s ease-in-out infinite}
+.sheen-slow{animation:sheen 7.2s ease-in-out infinite}
+@keyframes sheen{0%{transform:translateX(-260px) skewX(-22deg);opacity:0}12%{opacity:1}42%{transform:translateX(1320px) skewX(-22deg);opacity:0}100%{transform:translateX(1320px) skewX(-22deg);opacity:0}}
+
+.sheen-sm{animation:sheenSm 4.4s ease-in-out infinite}
+@keyframes sheenSm{0%{transform:translateX(-140px) skewX(-22deg);opacity:0}15%{opacity:1}48%{transform:translateX(620px) skewX(-22deg);opacity:0}100%{transform:translateX(620px) skewX(-22deg);opacity:0}}
+
+.sheen-btn{animation:sheenBtn 4.2s ease-in-out infinite}
+@keyframes sheenBtn{0%{transform:translateX(-90px) skewX(-22deg);opacity:0}15%{opacity:1}50%{transform:translateX(310px) skewX(-22deg);opacity:0}100%{transform:translateX(310px) skewX(-22deg);opacity:0}}
+
+.bar-shine{animation:barShine 3.2s linear infinite}
+@keyframes barShine{0%{transform:translateX(-120px)}100%{transform:translateX(540px)}}
+
+.cur{animation:cur 1s steps(2,end) infinite}
+@keyframes cur{0%{opacity:1}50%{opacity:0}}
+
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style><defs>
 <pattern id="fab" width="8" height="8" patternUnits="userSpaceOnUse">
@@ -19,20 +72,35 @@
   <path d="M2 0V8M6 0V8" stroke="#000" stroke-opacity=".085"/>
 </pattern>
 <linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0%" stop-color="#111F52"/>
+  <stop offset="0%" stop-color="#132259"/>
   <stop offset="55%" stop-color="#0B1437"/>
-  <stop offset="100%" stop-color="#080F2B"/>
+  <stop offset="100%" stop-color="#070E29"/>
 </linearGradient>
 <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0%" stop-color="#EE4242"/>
-  <stop offset="100%" stop-color="#CC262E"/>
+  <stop offset="0%" stop-color="#F24747"/>
+  <stop offset="100%" stop-color="#C8222B"/>
 </linearGradient>
 <linearGradient id="gCrimson" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0%" stop-color="#BA2230"/>
-  <stop offset="100%" stop-color="#8C1420"/>
+  <stop offset="0%" stop-color="#BF2433"/>
+  <stop offset="100%" stop-color="#8A1320"/>
 </linearGradient>
 <linearGradient id="gBlue" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0%" stop-color="#2960DB"/>
-  <stop offset="100%" stop-color="#1942A3"/>
+  <stop offset="0%" stop-color="#2D67E8"/>
+  <stop offset="100%" stop-color="#173E9B"/>
 </linearGradient>
-</defs><rect x="12" y="11" width="984" height="174" rx="26" fill="#050A1F" opacity=".55"/><rect x="8" y="6" width="984" height="174" rx="26" fill="url(#gCrimson)" stroke="#050A1F" stroke-width="3.5"/><rect x="8" y="6" width="984" height="174" rx="26" fill="url(#fab)"/><rect class="run" x="18" y="16" width="964" height="154" rx="18" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="12 10" stroke-linecap="round"/><path d="M18.0 16.0L148.0 16.0M18.0 16.0L141.6 56.2M18.0 16.0L123.2 92.4M18.0 16.0L94.4 121.2M18.0 16.0L58.2 139.6M18.0 16.0L18.0 146.0M42.3 16.0Q38.6 19.3 41.1 23.5Q36.6 25.5 37.7 30.3Q32.8 30.8 32.3 35.7Q27.5 34.6 25.5 39.1Q21.3 36.6 18.0 40.3M66.6 16.0Q59.3 22.5 64.2 31.0Q55.2 35.0 57.3 44.6Q47.6 45.6 46.6 55.3Q37.0 53.2 33.0 62.2Q24.5 57.3 18.0 64.6M90.9 16.0Q79.9 25.8 87.3 38.5Q73.9 44.5 77.0 58.8Q62.3 60.3 60.8 75.0Q46.5 71.9 40.5 85.3Q27.8 77.9 18.0 88.9M115.2 16.0Q100.6 29.1 110.4 46.0Q92.5 53.9 96.6 73.1Q77.1 75.1 75.1 94.6Q55.9 90.5 48.0 108.4Q31.1 98.6 18.0 113.2M139.5 16.0Q121.2 32.3 133.5 53.5Q111.1 63.4 116.3 87.4Q91.9 89.9 89.4 114.3Q65.4 109.1 55.5 131.5Q34.3 119.2 18.0 137.5" fill="none" stroke="#FFF4E0" stroke-opacity="0.42" stroke-width="1.35" stroke-linecap="round"/><path d="M982.0 170.0L852.0 170.0M982.0 170.0L858.4 129.8M982.0 170.0L876.8 93.6M982.0 170.0L905.6 64.8M982.0 170.0L941.8 46.4M982.0 170.0L982.0 40.0M957.7 170.0Q961.4 166.7 958.9 162.5Q963.4 160.5 962.3 155.7Q967.2 155.2 967.7 150.3Q972.5 151.4 974.5 146.9Q978.7 149.4 982.0 145.7M933.4 170.0Q940.7 163.5 935.8 155.0Q944.8 151.0 942.7 141.4Q952.4 140.4 953.4 130.7Q963.0 132.8 967.0 123.8Q975.5 128.7 982.0 121.4M909.1 170.0Q920.1 160.2 912.7 147.5Q926.1 141.5 923.0 127.2Q937.7 125.7 939.2 111.0Q953.5 114.1 959.5 100.7Q972.2 108.1 982.0 97.1M884.8 170.0Q899.4 156.9 889.6 140.0Q907.5 132.1 903.4 112.9Q922.9 110.9 924.9 91.4Q944.1 95.5 952.0 77.6Q968.9 87.4 982.0 72.8M860.5 170.0Q878.8 153.7 866.5 132.5Q888.9 122.6 883.7 98.6Q908.1 96.1 910.6 71.7Q934.6 76.9 944.5 54.5Q965.7 66.8 982.0 48.5" fill="none" stroke="#FFF4E0" stroke-opacity="0.42" stroke-width="1.35" stroke-linecap="round"/><text x="500" y="76" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="38" font-weight="900" letter-spacing="2" fill="#050A1F" stroke="#050A1F" stroke-width="6" stroke-linejoin="round">THANKS FOR VISITING!</text><text x="500" y="76" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="38" font-weight="900" letter-spacing="2" fill="#FFF4E0">THANKS FOR VISITING!</text><text x="500" y="114" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="20" font-weight="bold" fill="#FFF4E0">If my projects sparked an idea, drop a ★ or say hello!</text><text x="500" y="146" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#FFD166">Crafted by Md. Rakibul Hasan (Shuvo)  •  Dhaka, Bangladesh  •  rakibulhasanshuvo.me</text><circle cx="142" cy="92" r="20" fill="#1F4FBF" stroke="#050A1F" stroke-width="3"/><circle cx="142" cy="92" r="13.6" fill="none" stroke="#050A1F" stroke-opacity=".35" stroke-width="1.8"/><path d="M135.6 85.6L148.4 98.4M148.4 85.6L135.6 98.4" stroke="#FFF4E0" stroke-width="2.4" stroke-linecap="round"/><circle cx="858" cy="92" r="20" fill="#1F4FBF" stroke="#050A1F" stroke-width="3"/><circle cx="858" cy="92" r="13.6" fill="none" stroke="#050A1F" stroke-opacity=".35" stroke-width="1.8"/><path d="M851.6 85.6L864.4 98.4M864.4 85.6L851.6 98.4" stroke="#FFF4E0" stroke-width="2.4" stroke-linecap="round"/></svg>
+<linearGradient id="gSheen" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#FFF4E0" stop-opacity="0"/>
+  <stop offset="50%" stop-color="#FFF4E0" stop-opacity=".16"/>
+  <stop offset="100%" stop-color="#FFF4E0" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="gSheenStrong" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#FFF4E0" stop-opacity="0"/>
+  <stop offset="50%" stop-color="#FFF4E0" stop-opacity=".26"/>
+  <stop offset="100%" stop-color="#FFF4E0" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="gScan" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#8FB4FF" stop-opacity="0"/>
+  <stop offset="50%" stop-color="#8FB4FF" stop-opacity=".28"/>
+  <stop offset="100%" stop-color="#8FB4FF" stop-opacity="0"/>
+</linearGradient>
+</defs><rect x="12" y="11" width="984" height="174" rx="26" fill="#050A1F" opacity=".55"/><rect x="8" y="6" width="984" height="174" rx="26" fill="url(#gCrimson)" stroke="#050A1F" stroke-width="3.5"/><rect x="8" y="6" width="984" height="174" rx="26" fill="url(#fab)"/><rect class="run" x="18" y="16" width="964" height="154" rx="18" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="12 10" stroke-linecap="round"/><clipPath id="ftSh"><rect x="8" y="6" width="984" height="174" rx="26"/></clipPath><g clip-path="url(#ftSh)"><rect class="sheen" style="animation-delay:0.6s" x="8" y="-4" width="165" height="194" fill="url(#gSheenStrong)"/></g><g class="web-breath"><path d="M18.0 16.0L148.0 16.0M18.0 16.0L141.6 56.2M18.0 16.0L123.2 92.4M18.0 16.0L94.4 121.2M18.0 16.0L58.2 139.6M18.0 16.0L18.0 146.0M42.3 16.0Q38.6 19.3 41.1 23.5Q36.6 25.5 37.7 30.3Q32.8 30.8 32.3 35.7Q27.5 34.6 25.5 39.1Q21.3 36.6 18.0 40.3M66.6 16.0Q59.3 22.5 64.2 31.0Q55.2 35.0 57.3 44.6Q47.6 45.6 46.6 55.3Q37.0 53.2 33.0 62.2Q24.5 57.3 18.0 64.6M90.9 16.0Q79.9 25.8 87.3 38.5Q73.9 44.5 77.0 58.8Q62.3 60.3 60.8 75.0Q46.5 71.9 40.5 85.3Q27.8 77.9 18.0 88.9M115.2 16.0Q100.6 29.1 110.4 46.0Q92.5 53.9 96.6 73.1Q77.1 75.1 75.1 94.6Q55.9 90.5 48.0 108.4Q31.1 98.6 18.0 113.2M139.5 16.0Q121.2 32.3 133.5 53.5Q111.1 63.4 116.3 87.4Q91.9 89.9 89.4 114.3Q65.4 109.1 55.5 131.5Q34.3 119.2 18.0 137.5" fill="none" stroke="#FFF4E0" stroke-opacity="0.44" stroke-width="1.35" stroke-linecap="round"/><circle class="twinkle" style="animation-delay:1.3s" cx="57.3" cy="44.6" r="2.6" fill="#FFD166"/><circle class="twinkle" style="animation-delay:2.6s" cx="48.0" cy="108.4" r="2.6" fill="#FFD166"/></g><g class="web-breath"><path d="M982.0 170.0L852.0 170.0M982.0 170.0L858.4 129.8M982.0 170.0L876.8 93.6M982.0 170.0L905.6 64.8M982.0 170.0L941.8 46.4M982.0 170.0L982.0 40.0M957.7 170.0Q961.4 166.7 958.9 162.5Q963.4 160.5 962.3 155.7Q967.2 155.2 967.7 150.3Q972.5 151.4 974.5 146.9Q978.7 149.4 982.0 145.7M933.4 170.0Q940.7 163.5 935.8 155.0Q944.8 151.0 942.7 141.4Q952.4 140.4 953.4 130.7Q963.0 132.8 967.0 123.8Q975.5 128.7 982.0 121.4M909.1 170.0Q920.1 160.2 912.7 147.5Q926.1 141.5 923.0 127.2Q937.7 125.7 939.2 111.0Q953.5 114.1 959.5 100.7Q972.2 108.1 982.0 97.1M884.8 170.0Q899.4 156.9 889.6 140.0Q907.5 132.1 903.4 112.9Q922.9 110.9 924.9 91.4Q944.1 95.5 952.0 77.6Q968.9 87.4 982.0 72.8M860.5 170.0Q878.8 153.7 866.5 132.5Q888.9 122.6 883.7 98.6Q908.1 96.1 910.6 71.7Q934.6 76.9 944.5 54.5Q965.7 66.8 982.0 48.5" fill="none" stroke="#FFF4E0" stroke-opacity="0.44" stroke-width="1.35" stroke-linecap="round"/><circle class="twinkle" style="animation-delay:1.3s" cx="942.7" cy="141.4" r="2.6" fill="#FFD166"/><circle class="twinkle" style="animation-delay:2.6s" cx="952.0" cy="77.6" r="2.6" fill="#FFD166"/></g><g class="bob-sm"><text x="500" y="76" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="38" font-weight="900" letter-spacing="2" fill="#050A1F" stroke="#050A1F" stroke-width="6" stroke-linejoin="round">THANKS FOR VISITING!</text><text x="500" y="76" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="38" font-weight="900" letter-spacing="2" fill="#FFF4E0">THANKS FOR VISITING!</text></g><text x="500" y="114" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="20" font-weight="bold" fill="#FFF4E0">If my projects sparked an idea, drop a ★ or say hello!</text><text class="glow-breathe" x="500" y="146" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#FFD166">Crafted by Md. Rakibul Hasan (Shuvo)  •  Dhaka, Bangladesh  •  rakibulhasanshuvo.me</text><g class="spin-slow"><circle cx="142" cy="92" r="20" fill="#1F4FBF" stroke="#050A1F" stroke-width="3"/><circle cx="142" cy="92" r="13.6" fill="none" stroke="#050A1F" stroke-opacity=".35" stroke-width="1.8"/><path d="M135.6 85.6L148.4 98.4M148.4 85.6L135.6 98.4" stroke="#FFF4E0" stroke-width="2.4" stroke-linecap="round"/></g><g class="rock-rev"><circle cx="858" cy="92" r="20" fill="#1F4FBF" stroke="#050A1F" stroke-width="3"/><circle cx="858" cy="92" r="13.6" fill="none" stroke="#050A1F" stroke-opacity=".35" stroke-width="1.8"/><path d="M851.6 85.6L864.4 98.4M864.4 85.6L851.6 98.4" stroke="#FFF4E0" stroke-width="2.4" stroke-linecap="round"/></g></svg>

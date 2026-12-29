@@ -1,38 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="326" viewBox="0 0 1000 326" role="img" aria-label="GitHub Telemetry and Top Languages Breakdown"><style>
-.run{animation:run 3.2s linear infinite}
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="326" viewBox="0 0 1000 326" role="img" aria-label="GitHub Telemetry and Top Languages Breakdown"><style>
+.run{animation:run 2.8s linear infinite}
+.run-rev{animation:runRev 3.4s linear infinite}
+.run-fast{animation:run 1.7s linear infinite}
 @keyframes run{to{stroke-dashoffset:-40}}
-.run-slow{animation:run 5.5s linear infinite}
-.sway{animation:sway 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
-@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
-.bob{animation:bob 3.2s ease-in-out infinite}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes runRev{to{stroke-dashoffset:40}}
+
+.sway{animation:sway 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
+@keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+
+.rock{animation:rock 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.rock-rev{animation:rockRev 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes rock{0%,100%{transform:rotate(-16deg)}50%{transform:rotate(16deg)}}
+@keyframes rockRev{0%,100%{transform:rotate(16deg)}50%{transform:rotate(-16deg)}}
+
+.spin-slow{animation:spinSlow 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+
+.bob{animation:bob 3s ease-in-out infinite}
 .bob2{animation:bob2 3.8s ease-in-out infinite}
-@keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-.blink{animation:blink 4.4s infinite;transform-box:fill-box;transform-origin:center}
-@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
-.pulse{animation:pulse 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+.bob-sm{animation:bobSm 2.8s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+@keyframes bobSm{0%,100%{transform:translateY(0)}50%{transform:translateY(-3.5px)}}
+
+.nudge{animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+
+.blink{animation:blink 4.2s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,91%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+
+.pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.82)}}
+
+.ping{animation:ping 2.2s cubic-bezier(0,0,.2,1) infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ping{0%{transform:scale(1);opacity:.85}80%,100%{transform:scale(2.6);opacity:0}}
+
+.twinkle{animation:twinkle 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1.25)}}
+
+.web-breath{animation:webBreath 4.5s ease-in-out infinite}
+@keyframes webBreath{0%,100%{opacity:.7}50%{opacity:1}}
+
+.glow-breathe{animation:glowBreathe 3.2s ease-in-out infinite}
+@keyframes glowBreathe{0%,100%{opacity:.65}50%{opacity:1}}
+
+.steam1{animation:steam 2.6s ease-out infinite}
+.steam2{animation:steam 2.6s ease-out 1.3s infinite}
+@keyframes steam{0%{transform:translateY(4px);opacity:0}30%{opacity:.85}100%{transform:translateY(-14px);opacity:0}}
+
+.sheen{animation:sheen 5.5s ease-in-out infinite}
+.sheen-fast{animation:sheen 4s ease-in-out infinite}
+.sheen-slow{animation:sheen 7.2s ease-in-out infinite}
+@keyframes sheen{0%{transform:translateX(-260px) skewX(-22deg);opacity:0}12%{opacity:1}42%{transform:translateX(1320px) skewX(-22deg);opacity:0}100%{transform:translateX(1320px) skewX(-22deg);opacity:0}}
+
+.sheen-sm{animation:sheenSm 4.4s ease-in-out infinite}
+@keyframes sheenSm{0%{transform:translateX(-140px) skewX(-22deg);opacity:0}15%{opacity:1}48%{transform:translateX(620px) skewX(-22deg);opacity:0}100%{transform:translateX(620px) skewX(-22deg);opacity:0}}
+
+.sheen-btn{animation:sheenBtn 4.2s ease-in-out infinite}
+@keyframes sheenBtn{0%{transform:translateX(-90px) skewX(-22deg);opacity:0}15%{opacity:1}50%{transform:translateX(310px) skewX(-22deg);opacity:0}100%{transform:translateX(310px) skewX(-22deg);opacity:0}}
+
+.bar-shine{animation:barShine 3.2s linear infinite}
+@keyframes barShine{0%{transform:translateX(-120px)}100%{transform:translateX(540px)}}
+
+.cur{animation:cur 1s steps(2,end) infinite}
+@keyframes cur{0%{opacity:1}50%{opacity:0}}
+
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><style>
+.tel-scan{animation:telScan 7.2s ease-in-out infinite}
+@keyframes telScan{
+  0%,12%{transform:translateY(0px)}
+  18%,28%{transform:translateY(32px)}
+  35%,45%{transform:translateY(64px)}
+  52%,62%{transform:translateY(96px)}
+  69%,79%{transform:translateY(128px)}
+  85%,96%{transform:translateY(160px)}
+  100%{transform:translateY(0px)}
+}
 </style><defs>
 <pattern id="fab" width="8" height="8" patternUnits="userSpaceOnUse">
   <path d="M0 2H8M0 6H8" stroke="#fff" stroke-opacity=".045"/>
   <path d="M2 0V8M6 0V8" stroke="#000" stroke-opacity=".085"/>
 </pattern>
 <linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0%" stop-color="#111F52"/>
+  <stop offset="0%" stop-color="#132259"/>
   <stop offset="55%" stop-color="#0B1437"/>
-  <stop offset="100%" stop-color="#080F2B"/>
+  <stop offset="100%" stop-color="#070E29"/>
 </linearGradient>
 <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0%" stop-color="#EE4242"/>
-  <stop offset="100%" stop-color="#CC262E"/>
+  <stop offset="0%" stop-color="#F24747"/>
+  <stop offset="100%" stop-color="#C8222B"/>
 </linearGradient>
 <linearGradient id="gCrimson" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0%" stop-color="#BA2230"/>
-  <stop offset="100%" stop-color="#8C1420"/>
+  <stop offset="0%" stop-color="#BF2433"/>
+  <stop offset="100%" stop-color="#8A1320"/>
 </linearGradient>
 <linearGradient id="gBlue" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0%" stop-color="#2960DB"/>
-  <stop offset="100%" stop-color="#1942A3"/>
+  <stop offset="0%" stop-color="#2D67E8"/>
+  <stop offset="100%" stop-color="#173E9B"/>
 </linearGradient>
-</defs><rect x="12" y="11" width="984" height="310" rx="24" fill="#050A1F" opacity=".55"/><rect x="8" y="6" width="984" height="310" rx="24" fill="url(#gNavy)" stroke="#050A1F" stroke-width="3.5"/><rect x="8" y="6" width="984" height="310" rx="24" fill="url(#fab)"/><rect class="run" x="18" y="16" width="964" height="290" rx="16" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="12 10" stroke-linecap="round"/><path d="M984.0 16.0L984.0 136.0M984.0 16.0L938.1 126.9M984.0 16.0L899.1 100.9M984.0 16.0L873.1 61.9M984.0 16.0L864.0 16.0M984.0 43.6Q979.4 39.3 973.4 41.5Q970.8 35.7 964.5 35.5Q964.3 29.2 958.5 26.6Q960.7 20.6 956.4 16.0M984.0 71.2Q974.7 62.5 962.9 67.0Q957.6 55.5 945.0 55.0Q944.5 42.4 933.0 37.1Q937.5 25.3 928.8 16.0M984.0 98.8Q970.1 85.8 952.3 92.5Q944.5 75.2 925.5 74.5Q924.8 55.5 907.5 47.7Q914.2 29.9 901.2 16.0M984.0 126.3Q965.5 109.1 941.8 117.9Q931.3 94.9 906.0 94.0Q905.1 68.7 882.1 58.2Q890.9 34.5 873.7 16.0" fill="none" stroke="#FFF4E0" stroke-opacity="0.22" stroke-width="1.35" stroke-linecap="round"/><rect x="30" y="28" width="460" height="266" rx="16" fill="#070D26" stroke="#1F4FBF" stroke-opacity=".55" stroke-width="2"/><rect x="46" y="42" width="236" height="28" rx="8" fill="url(#gRed)" stroke="#050A1F" stroke-width="2"/><text x="164" y="61" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="14" font-weight="900" letter-spacing="1" fill="#FFF4E0">GITHUB TELEMETRY (2026)</text><circle cx="54" cy="92" r="4" fill="#FFD166"/><text x="68" y="96" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="16" fill="#C7D6F5">Yearly Contributions</text><text x="470" y="96" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="bold" fill="#FFD166">2,091</text><line x1="48" y1="106" x2="472" y2="106" stroke="#FFF4E0" stroke-opacity=".09" stroke-width="1"/><circle cx="54" cy="124" r="4" fill="#8FB4FF"/><text x="68" y="128" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="16" fill="#C7D6F5">Public Repositories</text><text x="470" y="128" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="bold" fill="#8FB4FF">118 repos</text><line x1="48" y1="138" x2="472" y2="138" stroke="#FFF4E0" stroke-opacity=".09" stroke-width="1"/><circle cx="54" cy="156" r="4" fill="#34D399"/><text x="68" y="160" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="16" fill="#C7D6F5">Active Coding Days (1Y)</text><text x="470" y="160" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="bold" fill="#34D399">240 days</text><line x1="48" y1="170" x2="472" y2="170" stroke="#FFF4E0" stroke-opacity=".09" stroke-width="1"/><circle cx="54" cy="188" r="4" fill="#E23636"/><text x="68" y="192" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="16" fill="#C7D6F5">Peak Single-Day Commits</text><text x="470" y="192" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="bold" fill="#E23636">130 commits</text><line x1="48" y1="202" x2="472" y2="202" stroke="#FFF4E0" stroke-opacity=".09" stroke-width="1"/><circle cx="54" cy="220" r="4" fill="#FFD166"/><text x="68" y="224" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="16" fill="#C7D6F5">Stars Earned (Public)</text><text x="470" y="224" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="bold" fill="#FFD166">94 ★</text><line x1="48" y1="234" x2="472" y2="234" stroke="#FFF4E0" stroke-opacity=".09" stroke-width="1"/><circle cx="54" cy="252" r="4" fill="#FFF4E0"/><text x="68" y="256" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="16" fill="#C7D6F5">Building on GitHub Since</text><text x="470" y="256" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="bold" fill="#FFF4E0">Dec 2022</text><rect x="510" y="28" width="460" height="266" rx="16" fill="#070D26" stroke="#E23636" stroke-opacity=".55" stroke-width="2"/><rect x="526" y="42" width="256" height="28" rx="8" fill="url(#gBlue)" stroke="#050A1F" stroke-width="2"/><text x="654" y="61" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="14" font-weight="900" letter-spacing="1" fill="#FFF4E0">TOP LANGUAGES (PUBLIC)</text><clipPath id="barClip"><rect x="528" y="86" width="424" height="18" rx="9"/></clipPath><g clip-path="url(#barClip)"><rect x="528.0" y="86" width="247.6" height="18" fill="#4B8BBE"/><rect x="774.8" y="86" width="95.8" height="18" fill="#38BDF8"/><rect x="869.7" y="86" width="44.9" height="18" fill="#F7DF1E"/><rect x="913.8" y="86" width="16.5" height="18" fill="#E34F26"/><rect x="929.5" y="86" width="13.1" height="18" fill="#F472B6"/><rect x="941.8" y="86" width="11.0" height="18" fill="#F59E0B"/></g><rect x="528" y="86" width="424" height="18" rx="9" fill="none" stroke="#050A1F" stroke-width="2"/><circle cx="535" cy="128" r="5.5" fill="#4B8BBE" stroke="#050A1F" stroke-width="1.4"/><text x="548" y="132" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="15.5" font-weight="bold" fill="#FFF4E0">Python</text><text x="728" y="132" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="bold" fill="#C7D6F5">58.2%</text><rect x="528" y="142" width="200" height="8" rx="4" fill="#172554"/><rect x="528" y="142" width="116.4" height="8" rx="4" fill="#4B8BBE"/><circle cx="753" cy="128" r="5.5" fill="#38BDF8" stroke="#050A1F" stroke-width="1.4"/><text x="766" y="132" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="15.5" font-weight="bold" fill="#FFF4E0">TypeScript</text><text x="946" y="132" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="bold" fill="#C7D6F5">22.4%</text><rect x="746" y="142" width="200" height="8" rx="4" fill="#172554"/><rect x="746" y="142" width="44.8" height="8" rx="4" fill="#38BDF8"/><circle cx="535" cy="182" r="5.5" fill="#F7DF1E" stroke="#050A1F" stroke-width="1.4"/><text x="548" y="186" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="15.5" font-weight="bold" fill="#FFF4E0">JavaScript</text><text x="728" y="186" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="bold" fill="#C7D6F5">10.4%</text><rect x="528" y="196" width="200" height="8" rx="4" fill="#172554"/><rect x="528" y="196" width="20.8" height="8" rx="4" fill="#F7DF1E"/><circle cx="753" cy="182" r="5.5" fill="#E34F26" stroke="#050A1F" stroke-width="1.4"/><text x="766" y="186" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="15.5" font-weight="bold" fill="#FFF4E0">HTML / CSS</text><text x="946" y="186" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="bold" fill="#C7D6F5">3.7%</text><rect x="746" y="196" width="200" height="8" rx="4" fill="#172554"/><rect x="746" y="196" width="10.0" height="8" rx="4" fill="#E34F26"/><circle cx="535" cy="236" r="5.5" fill="#F472B6" stroke="#050A1F" stroke-width="1.4"/><text x="548" y="240" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="15.5" font-weight="bold" fill="#FFF4E0">C / C++</text><text x="728" y="240" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="bold" fill="#C7D6F5">2.9%</text><rect x="528" y="250" width="200" height="8" rx="4" fill="#172554"/><rect x="528" y="250" width="10.0" height="8" rx="4" fill="#F472B6"/><circle cx="753" cy="236" r="5.5" fill="#F59E0B" stroke="#050A1F" stroke-width="1.4"/><text x="766" y="240" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="15.5" font-weight="bold" fill="#FFF4E0">Java / Other</text><text x="946" y="240" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="bold" fill="#C7D6F5">2.4%</text><rect x="746" y="250" width="200" height="8" rx="4" fill="#172554"/><rect x="746" y="250" width="10.0" height="8" rx="4" fill="#F59E0B"/></svg>
+<linearGradient id="gSheen" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#FFF4E0" stop-opacity="0"/>
+  <stop offset="50%" stop-color="#FFF4E0" stop-opacity=".16"/>
+  <stop offset="100%" stop-color="#FFF4E0" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="gSheenStrong" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#FFF4E0" stop-opacity="0"/>
+  <stop offset="50%" stop-color="#FFF4E0" stop-opacity=".26"/>
+  <stop offset="100%" stop-color="#FFF4E0" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="gScan" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#8FB4FF" stop-opacity="0"/>
+  <stop offset="50%" stop-color="#8FB4FF" stop-opacity=".28"/>
+  <stop offset="100%" stop-color="#8FB4FF" stop-opacity="0"/>
+</linearGradient>
+</defs><rect x="12" y="11" width="984" height="310" rx="24" fill="#050A1F" opacity=".55"/><rect x="8" y="6" width="984" height="310" rx="24" fill="url(#gNavy)" stroke="#050A1F" stroke-width="3.5"/><rect x="8" y="6" width="984" height="310" rx="24" fill="url(#fab)"/><rect class="run" x="18" y="16" width="964" height="290" rx="16" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="12 10" stroke-linecap="round"/><g class="web-breath"><path d="M984.0 16.0L984.0 136.0M984.0 16.0L938.1 126.9M984.0 16.0L899.1 100.9M984.0 16.0L873.1 61.9M984.0 16.0L864.0 16.0M984.0 43.6Q979.4 39.3 973.4 41.5Q970.8 35.7 964.5 35.5Q964.3 29.2 958.5 26.6Q960.7 20.6 956.4 16.0M984.0 71.2Q974.7 62.5 962.9 67.0Q957.6 55.5 945.0 55.0Q944.5 42.4 933.0 37.1Q937.5 25.3 928.8 16.0M984.0 98.8Q970.1 85.8 952.3 92.5Q944.5 75.2 925.5 74.5Q924.8 55.5 907.5 47.7Q914.2 29.9 901.2 16.0M984.0 126.3Q965.5 109.1 941.8 117.9Q931.3 94.9 906.0 94.0Q905.1 68.7 882.1 58.2Q890.9 34.5 873.7 16.0" fill="none" stroke="#FFF4E0" stroke-opacity="0.25" stroke-width="1.35" stroke-linecap="round"/><circle class="twinkle" style="animation-delay:1.3s" cx="945.0" cy="55.0" r="2.6" fill="#FFD166"/><circle class="twinkle" style="animation-delay:2.6s" cx="873.7" cy="16.0" r="2.6" fill="#FFD166"/></g><rect x="30" y="28" width="460" height="266" rx="16" fill="#070D26" stroke="#1F4FBF" stroke-opacity=".55" stroke-width="2"/><rect x="46" y="42" width="236" height="28" rx="8" fill="url(#gRed)" stroke="#050A1F" stroke-width="2"/><text x="164" y="61" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="14" font-weight="900" letter-spacing="1" fill="#FFF4E0">GITHUB TELEMETRY (2026)</text><rect class="tel-scan" x="40" y="78" width="440" height="26" rx="6" fill="#1F4FBF" fill-opacity=".2"/><circle class="pulse" style="animation-delay:0.0s" cx="54" cy="92" r="4.2" fill="#FFD166"/><text x="68" y="96" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="16" fill="#C7D6F5">Yearly Contributions</text><text x="470" y="96" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="bold" fill="#FFD166">2,091</text><line x1="48" y1="106" x2="472" y2="106" stroke="#FFF4E0" stroke-opacity=".09" stroke-width="1"/><circle class="pulse" style="animation-delay:0.3s" cx="54" cy="124" r="4.2" fill="#8FB4FF"/><text x="68" y="128" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="16" fill="#C7D6F5">Public Repositories</text><text x="470" y="128" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="bold" fill="#8FB4FF">118 repos</text><line x1="48" y1="138" x2="472" y2="138" stroke="#FFF4E0" stroke-opacity=".09" stroke-width="1"/><circle class="pulse" style="animation-delay:0.6s" cx="54" cy="156" r="4.2" fill="#34D399"/><text x="68" y="160" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="16" fill="#C7D6F5">Active Coding Days (1Y)</text><text x="470" y="160" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="bold" fill="#34D399">240 days</text><line x1="48" y1="170" x2="472" y2="170" stroke="#FFF4E0" stroke-opacity=".09" stroke-width="1"/><circle class="pulse" style="animation-delay:0.9s" cx="54" cy="188" r="4.2" fill="#E23636"/><text x="68" y="192" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="16" fill="#C7D6F5">Peak Single-Day Commits</text><text x="470" y="192" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="bold" fill="#E23636">130 commits</text><line x1="48" y1="202" x2="472" y2="202" stroke="#FFF4E0" stroke-opacity=".09" stroke-width="1"/><circle class="pulse" style="animation-delay:1.2s" cx="54" cy="220" r="4.2" fill="#FFD166"/><text x="68" y="224" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="16" fill="#C7D6F5">Stars Earned (Public)</text><text x="470" y="224" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="bold" fill="#FFD166">94 ★</text><line x1="48" y1="234" x2="472" y2="234" stroke="#FFF4E0" stroke-opacity=".09" stroke-width="1"/><circle class="pulse" style="animation-delay:1.5s" cx="54" cy="252" r="4.2" fill="#FFF4E0"/><text x="68" y="256" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="16" fill="#C7D6F5">Building on GitHub Since</text><text x="470" y="256" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" font-weight="bold" fill="#FFF4E0">Dec 2022</text><rect x="510" y="28" width="460" height="266" rx="16" fill="#070D26" stroke="#E23636" stroke-opacity=".55" stroke-width="2"/><rect x="526" y="42" width="256" height="28" rx="8" fill="url(#gBlue)" stroke="#050A1F" stroke-width="2"/><text x="654" y="61" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="14" font-weight="900" letter-spacing="1" fill="#FFF4E0">TOP LANGUAGES (PUBLIC)</text><clipPath id="barClip"><rect x="528" y="86" width="424" height="18" rx="9"/></clipPath><g clip-path="url(#barClip)"><rect x="528.0" y="86" width="247.6" height="18" fill="#4B8BBE"/><rect x="774.8" y="86" width="95.8" height="18" fill="#38BDF8"/><rect x="869.7" y="86" width="44.9" height="18" fill="#F7DF1E"/><rect x="913.8" y="86" width="16.5" height="18" fill="#E34F26"/><rect x="929.5" y="86" width="13.1" height="18" fill="#F472B6"/><rect x="941.8" y="86" width="11.0" height="18" fill="#F59E0B"/><rect class="bar-shine" x="528" y="86" width="85" height="18" fill="url(#gSheenStrong)"/></g><rect x="528" y="86" width="424" height="18" rx="9" fill="none" stroke="#050A1F" stroke-width="2"/><circle class="pulse" style="animation-delay:0.00s" cx="535" cy="128" r="5.5" fill="#4B8BBE" stroke="#050A1F" stroke-width="1.4"/><text x="548" y="132" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="15.5" font-weight="bold" fill="#FFF4E0">Python</text><text x="728" y="132" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="bold" fill="#C7D6F5">58.2%</text><rect x="528" y="142" width="200" height="8" rx="4" fill="#172554"/><clipPath id="lb0"><rect x="528" y="142" width="116.4" height="8" rx="4"/></clipPath><g clip-path="url(#lb0)"><rect x="528" y="142" width="116.4" height="8" fill="#4B8BBE"/><rect class="bar-shine" style="animation-delay:0.0s" x="528" y="142" width="45" height="8" fill="url(#gSheenStrong)"/></g><circle class="pulse" style="animation-delay:0.25s" cx="753" cy="128" r="5.5" fill="#38BDF8" stroke="#050A1F" stroke-width="1.4"/><text x="766" y="132" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="15.5" font-weight="bold" fill="#FFF4E0">TypeScript</text><text x="946" y="132" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="bold" fill="#C7D6F5">22.4%</text><rect x="746" y="142" width="200" height="8" rx="4" fill="#172554"/><clipPath id="lb1"><rect x="746" y="142" width="44.8" height="8" rx="4"/></clipPath><g clip-path="url(#lb1)"><rect x="746" y="142" width="44.8" height="8" fill="#38BDF8"/><rect class="bar-shine" style="animation-delay:0.4s" x="746" y="142" width="45" height="8" fill="url(#gSheenStrong)"/></g><circle class="pulse" style="animation-delay:0.50s" cx="535" cy="182" r="5.5" fill="#F7DF1E" stroke="#050A1F" stroke-width="1.4"/><text x="548" y="186" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="15.5" font-weight="bold" fill="#FFF4E0">JavaScript</text><text x="728" y="186" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="bold" fill="#C7D6F5">10.4%</text><rect x="528" y="196" width="200" height="8" rx="4" fill="#172554"/><clipPath id="lb2"><rect x="528" y="196" width="20.8" height="8" rx="4"/></clipPath><g clip-path="url(#lb2)"><rect x="528" y="196" width="20.8" height="8" fill="#F7DF1E"/><rect class="bar-shine" style="animation-delay:0.8s" x="528" y="196" width="45" height="8" fill="url(#gSheenStrong)"/></g><circle class="pulse" style="animation-delay:0.75s" cx="753" cy="182" r="5.5" fill="#E34F26" stroke="#050A1F" stroke-width="1.4"/><text x="766" y="186" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="15.5" font-weight="bold" fill="#FFF4E0">HTML / CSS</text><text x="946" y="186" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="bold" fill="#C7D6F5">3.7%</text><rect x="746" y="196" width="200" height="8" rx="4" fill="#172554"/><clipPath id="lb3"><rect x="746" y="196" width="12.0" height="8" rx="4"/></clipPath><g clip-path="url(#lb3)"><rect x="746" y="196" width="12.0" height="8" fill="#E34F26"/><rect class="bar-shine" style="animation-delay:1.2s" x="746" y="196" width="45" height="8" fill="url(#gSheenStrong)"/></g><circle class="pulse" style="animation-delay:1.00s" cx="535" cy="236" r="5.5" fill="#F472B6" stroke="#050A1F" stroke-width="1.4"/><text x="548" y="240" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="15.5" font-weight="bold" fill="#FFF4E0">C / C++</text><text x="728" y="240" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="bold" fill="#C7D6F5">2.9%</text><rect x="528" y="250" width="200" height="8" rx="4" fill="#172554"/><clipPath id="lb4"><rect x="528" y="250" width="12.0" height="8" rx="4"/></clipPath><g clip-path="url(#lb4)"><rect x="528" y="250" width="12.0" height="8" fill="#F472B6"/><rect class="bar-shine" style="animation-delay:1.6s" x="528" y="250" width="45" height="8" fill="url(#gSheenStrong)"/></g><circle class="pulse" style="animation-delay:1.25s" cx="753" cy="236" r="5.5" fill="#F59E0B" stroke="#050A1F" stroke-width="1.4"/><text x="766" y="240" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="15.5" font-weight="bold" fill="#FFF4E0">Java / Other</text><text x="946" y="240" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="bold" fill="#C7D6F5">2.4%</text><rect x="746" y="250" width="200" height="8" rx="4" fill="#172554"/><clipPath id="lb5"><rect x="746" y="250" width="12.0" height="8" rx="4"/></clipPath><g clip-path="url(#lb5)"><rect x="746" y="250" width="12.0" height="8" fill="#F59E0B"/><rect class="bar-shine" style="animation-delay:2.0s" x="746" y="250" width="45" height="8" fill="url(#gSheenStrong)"/></g></svg>

@@ -1,38 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="464" viewBox="0 0 1000 464" role="img" aria-label="What Rakibul Hasan is currently building and learning"><style>
-.run{animation:run 3.2s linear infinite}
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="464" viewBox="0 0 1000 464" role="img" aria-label="What Rakibul Hasan is currently building and learning"><style>
+.run{animation:run 2.8s linear infinite}
+.run-rev{animation:runRev 3.4s linear infinite}
+.run-fast{animation:run 1.7s linear infinite}
 @keyframes run{to{stroke-dashoffset:-40}}
-.run-slow{animation:run 5.5s linear infinite}
-.sway{animation:sway 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
-@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
-.bob{animation:bob 3.2s ease-in-out infinite}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes runRev{to{stroke-dashoffset:40}}
+
+.sway{animation:sway 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
+@keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+
+.rock{animation:rock 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.rock-rev{animation:rockRev 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes rock{0%,100%{transform:rotate(-16deg)}50%{transform:rotate(16deg)}}
+@keyframes rockRev{0%,100%{transform:rotate(16deg)}50%{transform:rotate(-16deg)}}
+
+.spin-slow{animation:spinSlow 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+
+.bob{animation:bob 3s ease-in-out infinite}
 .bob2{animation:bob2 3.8s ease-in-out infinite}
-@keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-.blink{animation:blink 4.4s infinite;transform-box:fill-box;transform-origin:center}
-@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
-.pulse{animation:pulse 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+.bob-sm{animation:bobSm 2.8s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+@keyframes bobSm{0%,100%{transform:translateY(0)}50%{transform:translateY(-3.5px)}}
+
+.nudge{animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+
+.blink{animation:blink 4.2s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,91%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+
+.pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.82)}}
+
+.ping{animation:ping 2.2s cubic-bezier(0,0,.2,1) infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ping{0%{transform:scale(1);opacity:.85}80%,100%{transform:scale(2.6);opacity:0}}
+
+.twinkle{animation:twinkle 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1.25)}}
+
+.web-breath{animation:webBreath 4.5s ease-in-out infinite}
+@keyframes webBreath{0%,100%{opacity:.7}50%{opacity:1}}
+
+.glow-breathe{animation:glowBreathe 3.2s ease-in-out infinite}
+@keyframes glowBreathe{0%,100%{opacity:.65}50%{opacity:1}}
+
+.steam1{animation:steam 2.6s ease-out infinite}
+.steam2{animation:steam 2.6s ease-out 1.3s infinite}
+@keyframes steam{0%{transform:translateY(4px);opacity:0}30%{opacity:.85}100%{transform:translateY(-14px);opacity:0}}
+
+.sheen{animation:sheen 5.5s ease-in-out infinite}
+.sheen-fast{animation:sheen 4s ease-in-out infinite}
+.sheen-slow{animation:sheen 7.2s ease-in-out infinite}
+@keyframes sheen{0%{transform:translateX(-260px) skewX(-22deg);opacity:0}12%{opacity:1}42%{transform:translateX(1320px) skewX(-22deg);opacity:0}100%{transform:translateX(1320px) skewX(-22deg);opacity:0}}
+
+.sheen-sm{animation:sheenSm 4.4s ease-in-out infinite}
+@keyframes sheenSm{0%{transform:translateX(-140px) skewX(-22deg);opacity:0}15%{opacity:1}48%{transform:translateX(620px) skewX(-22deg);opacity:0}100%{transform:translateX(620px) skewX(-22deg);opacity:0}}
+
+.sheen-btn{animation:sheenBtn 4.2s ease-in-out infinite}
+@keyframes sheenBtn{0%{transform:translateX(-90px) skewX(-22deg);opacity:0}15%{opacity:1}50%{transform:translateX(310px) skewX(-22deg);opacity:0}100%{transform:translateX(310px) skewX(-22deg);opacity:0}}
+
+.bar-shine{animation:barShine 3.2s linear infinite}
+@keyframes barShine{0%{transform:translateX(-120px)}100%{transform:translateX(540px)}}
+
+.cur{animation:cur 1s steps(2,end) infinite}
+@keyframes cur{0%{opacity:1}50%{opacity:0}}
+
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><style>
+.row-hi{animation:rowHi 9s ease-in-out infinite}
+@keyframes rowHi{
+  0%,12%{transform:translateY(0px)}
+  17%,29%{transform:translateY(68px)}
+  34%,46%{transform:translateY(136px)}
+  51%,63%{transform:translateY(204px)}
+  68%,80%{transform:translateY(272px)}
+  85%,96%{transform:translateY(340px)}
+  100%{transform:translateY(0px)}
+}
 </style><defs>
 <pattern id="fab" width="8" height="8" patternUnits="userSpaceOnUse">
   <path d="M0 2H8M0 6H8" stroke="#fff" stroke-opacity=".045"/>
   <path d="M2 0V8M6 0V8" stroke="#000" stroke-opacity=".085"/>
 </pattern>
 <linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0%" stop-color="#111F52"/>
+  <stop offset="0%" stop-color="#132259"/>
   <stop offset="55%" stop-color="#0B1437"/>
-  <stop offset="100%" stop-color="#080F2B"/>
+  <stop offset="100%" stop-color="#070E29"/>
 </linearGradient>
 <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0%" stop-color="#EE4242"/>
-  <stop offset="100%" stop-color="#CC262E"/>
+  <stop offset="0%" stop-color="#F24747"/>
+  <stop offset="100%" stop-color="#C8222B"/>
 </linearGradient>
 <linearGradient id="gCrimson" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0%" stop-color="#BA2230"/>
-  <stop offset="100%" stop-color="#8C1420"/>
+  <stop offset="0%" stop-color="#BF2433"/>
+  <stop offset="100%" stop-color="#8A1320"/>
 </linearGradient>
 <linearGradient id="gBlue" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0%" stop-color="#2960DB"/>
-  <stop offset="100%" stop-color="#1942A3"/>
+  <stop offset="0%" stop-color="#2D67E8"/>
+  <stop offset="100%" stop-color="#173E9B"/>
 </linearGradient>
-</defs><rect x="12" y="11" width="984" height="448" rx="26" fill="#050A1F" opacity=".55"/><rect x="8" y="6" width="984" height="448" rx="26" fill="url(#gNavy)" stroke="#050A1F" stroke-width="3.5"/><rect x="8" y="6" width="984" height="448" rx="26" fill="url(#fab)"/><rect class="run" x="18" y="16" width="964" height="428" rx="18" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="12 10" stroke-linecap="round"/><path d="M984.0 446.0L829.0 446.0M984.0 446.0L836.6 398.1M984.0 446.0L858.6 354.9M984.0 446.0L892.9 320.6M984.0 446.0L936.1 298.6M984.0 446.0L984.0 291.0M955.0 446.0Q959.4 442.1 956.4 437.0Q961.8 434.7 960.6 429.0Q966.4 428.4 967.0 422.6Q972.7 423.8 975.0 418.4Q980.1 421.4 984.0 417.0M926.1 446.0Q934.8 438.2 928.9 428.1Q939.6 423.4 937.1 411.9Q948.8 410.8 949.9 399.1Q961.4 401.6 966.1 390.9Q976.2 396.8 984.0 388.1M897.1 446.0Q910.2 434.3 901.3 419.1Q917.4 412.1 913.7 394.9Q931.1 393.1 932.9 375.7Q950.1 379.4 957.1 363.3Q972.3 372.2 984.0 359.1M868.1 446.0Q885.6 430.4 873.8 410.2Q895.2 400.8 890.2 377.9Q913.5 375.5 915.9 352.2Q938.8 357.2 948.2 335.8Q968.4 347.6 984.0 330.1M839.1 446.0Q861.0 426.5 846.2 401.2Q873.0 389.4 866.8 360.9Q895.9 357.9 898.9 328.8Q927.4 335.0 939.2 308.2Q964.5 323.0 984.0 301.1" fill="none" stroke="#FFF4E0" stroke-opacity="0.28" stroke-width="1.35" stroke-linecap="round"/><rect x="40" y="37" width="224" height="52" rx="12" fill="#050A1F" opacity=".55"/><rect x="36" y="32" width="224" height="52" rx="12" fill="url(#gRed)" stroke="#050A1F" stroke-width="3.5"/><rect x="36" y="32" width="224" height="52" rx="12" fill="url(#fab)"/><rect class="run" x="42" y="38" width="212" height="40" rx="8" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="9 7" stroke-linecap="round"/><text x="148" y="65" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="18" font-weight="900" letter-spacing="0.8" fill="#FFF4E0">BUILDING</text><path class="run" d="M268 58H304" stroke="#FFF4E0" stroke-width="3" stroke-dasharray="6 5"/><text x="318" y="66" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="21.5" font-weight="bold" fill="#FFF4E0">Production Full-Stack SaaS, E-Commerce &amp; Distributed APIs</text><rect x="40" y="105" width="224" height="52" rx="12" fill="#050A1F" opacity=".55"/><rect x="36" y="100" width="224" height="52" rx="12" fill="url(#gBlue)" stroke="#050A1F" stroke-width="3.5"/><rect x="36" y="100" width="224" height="52" rx="12" fill="url(#fab)"/><rect class="run" x="42" y="106" width="212" height="40" rx="8" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="9 7" stroke-linecap="round"/><text x="148" y="133" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="18" font-weight="900" letter-spacing="0.8" fill="#FFF4E0">ARCHITECTING</text><path class="run" d="M268 126H304" stroke="#FFF4E0" stroke-width="3" stroke-dasharray="6 5"/><text x="318" y="134" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="21.5" font-weight="bold" fill="#FFF4E0">Next.js 15/16 App Router, Monorepos &amp; Event-Driven Systems</text><rect x="40" y="173" width="224" height="52" rx="12" fill="#050A1F" opacity=".55"/><rect x="36" y="168" width="224" height="52" rx="12" fill="url(#gRed)" stroke="#050A1F" stroke-width="3.5"/><rect x="36" y="168" width="224" height="52" rx="12" fill="url(#fab)"/><rect class="run" x="42" y="174" width="212" height="40" rx="8" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="9 7" stroke-linecap="round"/><text x="148" y="201" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="18" font-weight="900" letter-spacing="0.8" fill="#FFF4E0">ENGINEERING</text><path class="run" d="M268 194H304" stroke="#FFF4E0" stroke-width="3" stroke-dasharray="6 5"/><text x="318" y="202" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="21.5" font-weight="bold" fill="#FFF4E0">PostgreSQL, Prisma ORM, Redis Caching &amp; Spring Boot 4</text><rect x="40" y="241" width="224" height="52" rx="12" fill="#050A1F" opacity=".55"/><rect x="36" y="236" width="224" height="52" rx="12" fill="url(#gBlue)" stroke="#050A1F" stroke-width="3.5"/><rect x="36" y="236" width="224" height="52" rx="12" fill="url(#fab)"/><rect class="run" x="42" y="242" width="212" height="40" rx="8" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="9 7" stroke-linecap="round"/><text x="148" y="269" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="18" font-weight="900" letter-spacing="0.8" fill="#FFF4E0">PRACTICING</text><path class="run" d="M268 262H304" stroke="#FFF4E0" stroke-width="3" stroke-dasharray="6 5"/><text x="318" y="270" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="21.5" font-weight="bold" fill="#FFF4E0">Advanced Graph Theory, Dynamic Programming &amp; System Design</text><rect x="40" y="309" width="224" height="52" rx="12" fill="#050A1F" opacity=".55"/><rect x="36" y="304" width="224" height="52" rx="12" fill="url(#gRed)" stroke="#050A1F" stroke-width="3.5"/><rect x="36" y="304" width="224" height="52" rx="12" fill="url(#fab)"/><rect class="run" x="42" y="310" width="212" height="40" rx="8" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="9 7" stroke-linecap="round"/><text x="148" y="337" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="18" font-weight="900" letter-spacing="0.8" fill="#FFF4E0">EXPLORING</text><path class="run" d="M268 330H304" stroke="#FFF4E0" stroke-width="3" stroke-dasharray="6 5"/><text x="318" y="338" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="21.5" font-weight="bold" fill="#FFF4E0">Explainable AI (XAI), Microservices, Docker &amp; Motion UI</text><rect x="40" y="377" width="224" height="52" rx="12" fill="#050A1F" opacity=".55"/><rect x="36" y="372" width="224" height="52" rx="12" fill="url(#gBlue)" stroke="#050A1F" stroke-width="3.5"/><rect x="36" y="372" width="224" height="52" rx="12" fill="url(#fab)"/><rect class="run" x="42" y="378" width="212" height="40" rx="8" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="9 7" stroke-linecap="round"/><text x="148" y="405" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="18" font-weight="900" letter-spacing="0.8" fill="#FFF4E0">ASK ME ABOUT</text><path class="run" d="M268 398H304" stroke="#FFF4E0" stroke-width="3" stroke-dasharray="6 5"/><text x="318" y="406" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="21.5" font-weight="bold" fill="#FFF4E0">React, Next.js, TypeScript, Node.js, PostgreSQL &amp; DSA</text></svg>
+<linearGradient id="gSheen" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#FFF4E0" stop-opacity="0"/>
+  <stop offset="50%" stop-color="#FFF4E0" stop-opacity=".16"/>
+  <stop offset="100%" stop-color="#FFF4E0" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="gSheenStrong" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#FFF4E0" stop-opacity="0"/>
+  <stop offset="50%" stop-color="#FFF4E0" stop-opacity=".26"/>
+  <stop offset="100%" stop-color="#FFF4E0" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="gScan" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#8FB4FF" stop-opacity="0"/>
+  <stop offset="50%" stop-color="#8FB4FF" stop-opacity=".28"/>
+  <stop offset="100%" stop-color="#8FB4FF" stop-opacity="0"/>
+</linearGradient>
+</defs><rect x="12" y="11" width="984" height="448" rx="26" fill="#050A1F" opacity=".55"/><rect x="8" y="6" width="984" height="448" rx="26" fill="url(#gNavy)" stroke="#050A1F" stroke-width="3.5"/><rect x="8" y="6" width="984" height="448" rx="26" fill="url(#fab)"/><rect class="run" x="18" y="16" width="964" height="428" rx="18" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="12 10" stroke-linecap="round"/><g class="web-breath"><path d="M984.0 446.0L829.0 446.0M984.0 446.0L836.6 398.1M984.0 446.0L858.6 354.9M984.0 446.0L892.9 320.6M984.0 446.0L936.1 298.6M984.0 446.0L984.0 291.0M955.0 446.0Q959.4 442.1 956.4 437.0Q961.8 434.7 960.6 429.0Q966.4 428.4 967.0 422.6Q972.7 423.8 975.0 418.4Q980.1 421.4 984.0 417.0M926.1 446.0Q934.8 438.2 928.9 428.1Q939.6 423.4 937.1 411.9Q948.8 410.8 949.9 399.1Q961.4 401.6 966.1 390.9Q976.2 396.8 984.0 388.1M897.1 446.0Q910.2 434.3 901.3 419.1Q917.4 412.1 913.7 394.9Q931.1 393.1 932.9 375.7Q950.1 379.4 957.1 363.3Q972.3 372.2 984.0 359.1M868.1 446.0Q885.6 430.4 873.8 410.2Q895.2 400.8 890.2 377.9Q913.5 375.5 915.9 352.2Q938.8 357.2 948.2 335.8Q968.4 347.6 984.0 330.1M839.1 446.0Q861.0 426.5 846.2 401.2Q873.0 389.4 866.8 360.9Q895.9 357.9 898.9 328.8Q927.4 335.0 939.2 308.2Q964.5 323.0 984.0 301.1" fill="none" stroke="#FFF4E0" stroke-opacity="0.3" stroke-width="1.35" stroke-linecap="round"/><circle class="twinkle" style="animation-delay:1.3s" cx="937.1" cy="411.9" r="2.6" fill="#FFD166"/><circle class="twinkle" style="animation-delay:2.6s" cx="948.2" cy="335.8" r="2.6" fill="#FFD166"/></g><rect class="row-hi" x="28" y="26" width="944" height="62" rx="14" fill="#1F4FBF" fill-opacity=".16" stroke="#8FB4FF" stroke-opacity=".28" stroke-width="1.2"/><rect x="40" y="37" width="224" height="52" rx="12" fill="#050A1F" opacity=".55"/><rect x="36" y="32" width="224" height="52" rx="12" fill="url(#gRed)" stroke="#050A1F" stroke-width="3.5"/><rect x="36" y="32" width="224" height="52" rx="12" fill="url(#fab)"/><rect class="run" x="42" y="38" width="212" height="40" rx="8" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="9 7" stroke-linecap="round"/><clipPath id="nw0"><rect x="36" y="32" width="224" height="52" rx="12"/></clipPath><g clip-path="url(#nw0)"><rect class="sheen-btn" style="animation-delay:0.0s" x="36" y="22" width="65" height="72" fill="url(#gSheenStrong)"/></g><text x="148" y="65" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="18" font-weight="900" letter-spacing="0.8" fill="#FFF4E0">BUILDING</text><path class="run-fast" d="M268 58H304" stroke="#FFD166" stroke-width="3" stroke-dasharray="6 5"/><text x="318" y="66" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="21.5" font-weight="bold" fill="#FFF4E0">Production Full-Stack SaaS, E-Commerce &amp; Distributed APIs</text><rect x="40" y="105" width="224" height="52" rx="12" fill="#050A1F" opacity=".55"/><rect x="36" y="100" width="224" height="52" rx="12" fill="url(#gBlue)" stroke="#050A1F" stroke-width="3.5"/><rect x="36" y="100" width="224" height="52" rx="12" fill="url(#fab)"/><rect class="run-rev" x="42" y="106" width="212" height="40" rx="8" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="9 7" stroke-linecap="round"/><clipPath id="nw1"><rect x="36" y="100" width="224" height="52" rx="12"/></clipPath><g clip-path="url(#nw1)"><rect class="sheen-btn" style="animation-delay:0.7s" x="36" y="90" width="65" height="72" fill="url(#gSheenStrong)"/></g><text x="148" y="133" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="18" font-weight="900" letter-spacing="0.8" fill="#FFF4E0">ARCHITECTING</text><path class="run-fast" d="M268 126H304" stroke="#FFD166" stroke-width="3" stroke-dasharray="6 5"/><text x="318" y="134" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="21.5" font-weight="bold" fill="#FFF4E0">Next.js 15/16 App Router, Monorepos &amp; Event-Driven Systems</text><rect x="40" y="173" width="224" height="52" rx="12" fill="#050A1F" opacity=".55"/><rect x="36" y="168" width="224" height="52" rx="12" fill="url(#gRed)" stroke="#050A1F" stroke-width="3.5"/><rect x="36" y="168" width="224" height="52" rx="12" fill="url(#fab)"/><rect class="run" x="42" y="174" width="212" height="40" rx="8" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="9 7" stroke-linecap="round"/><clipPath id="nw2"><rect x="36" y="168" width="224" height="52" rx="12"/></clipPath><g clip-path="url(#nw2)"><rect class="sheen-btn" style="animation-delay:1.4s" x="36" y="158" width="65" height="72" fill="url(#gSheenStrong)"/></g><text x="148" y="201" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="18" font-weight="900" letter-spacing="0.8" fill="#FFF4E0">ENGINEERING</text><path class="run-fast" d="M268 194H304" stroke="#FFD166" stroke-width="3" stroke-dasharray="6 5"/><text x="318" y="202" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="21.5" font-weight="bold" fill="#FFF4E0">PostgreSQL, Prisma ORM, Redis Caching &amp; Spring Boot 4</text><rect x="40" y="241" width="224" height="52" rx="12" fill="#050A1F" opacity=".55"/><rect x="36" y="236" width="224" height="52" rx="12" fill="url(#gBlue)" stroke="#050A1F" stroke-width="3.5"/><rect x="36" y="236" width="224" height="52" rx="12" fill="url(#fab)"/><rect class="run-rev" x="42" y="242" width="212" height="40" rx="8" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="9 7" stroke-linecap="round"/><clipPath id="nw3"><rect x="36" y="236" width="224" height="52" rx="12"/></clipPath><g clip-path="url(#nw3)"><rect class="sheen-btn" style="animation-delay:2.1s" x="36" y="226" width="65" height="72" fill="url(#gSheenStrong)"/></g><text x="148" y="269" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="18" font-weight="900" letter-spacing="0.8" fill="#FFF4E0">PRACTICING</text><path class="run-fast" d="M268 262H304" stroke="#FFD166" stroke-width="3" stroke-dasharray="6 5"/><text x="318" y="270" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="21.5" font-weight="bold" fill="#FFF4E0">Advanced Graph Theory, Dynamic Programming &amp; System Design</text><rect x="40" y="309" width="224" height="52" rx="12" fill="#050A1F" opacity=".55"/><rect x="36" y="304" width="224" height="52" rx="12" fill="url(#gRed)" stroke="#050A1F" stroke-width="3.5"/><rect x="36" y="304" width="224" height="52" rx="12" fill="url(#fab)"/><rect class="run" x="42" y="310" width="212" height="40" rx="8" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="9 7" stroke-linecap="round"/><clipPath id="nw4"><rect x="36" y="304" width="224" height="52" rx="12"/></clipPath><g clip-path="url(#nw4)"><rect class="sheen-btn" style="animation-delay:2.8s" x="36" y="294" width="65" height="72" fill="url(#gSheenStrong)"/></g><text x="148" y="337" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="18" font-weight="900" letter-spacing="0.8" fill="#FFF4E0">EXPLORING</text><path class="run-fast" d="M268 330H304" stroke="#FFD166" stroke-width="3" stroke-dasharray="6 5"/><text x="318" y="338" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="21.5" font-weight="bold" fill="#FFF4E0">Explainable AI (XAI), Microservices, Docker &amp; Motion UI</text><rect x="40" y="377" width="224" height="52" rx="12" fill="#050A1F" opacity=".55"/><rect x="36" y="372" width="224" height="52" rx="12" fill="url(#gBlue)" stroke="#050A1F" stroke-width="3.5"/><rect x="36" y="372" width="224" height="52" rx="12" fill="url(#fab)"/><rect class="run-rev" x="42" y="378" width="212" height="40" rx="8" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="9 7" stroke-linecap="round"/><clipPath id="nw5"><rect x="36" y="372" width="224" height="52" rx="12"/></clipPath><g clip-path="url(#nw5)"><rect class="sheen-btn" style="animation-delay:3.5s" x="36" y="362" width="65" height="72" fill="url(#gSheenStrong)"/></g><text x="148" y="405" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="18" font-weight="900" letter-spacing="0.8" fill="#FFF4E0">ASK ME ABOUT</text><path class="run-fast" d="M268 398H304" stroke="#FFD166" stroke-width="3" stroke-dasharray="6 5"/><text x="318" y="406" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="21.5" font-weight="bold" fill="#FFF4E0">React, Next.js, TypeScript, Node.js, PostgreSQL &amp; DSA</text></svg>
