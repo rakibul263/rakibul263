@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="286" viewBox="0 0 490 286" role="img" aria-label="CodeKotha — Bengali-Based Programming Language in C++"><style>
+.run{animation:run 3.2s linear infinite}
+@keyframes run{to{stroke-dashoffset:-40}}
+.run-slow{animation:run 5.5s linear infinite}
+.sway{animation:sway 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.bob{animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.bob2{animation:bob2 3.8s ease-in-out infinite}
+@keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.blink{animation:blink 4.4s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+.pulse{animation:pulse 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs>
+<pattern id="fab" width="8" height="8" patternUnits="userSpaceOnUse">
+  <path d="M0 2H8M0 6H8" stroke="#fff" stroke-opacity=".045"/>
+  <path d="M2 0V8M6 0V8" stroke="#000" stroke-opacity=".085"/>
+</pattern>
+<linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#111F52"/>
+  <stop offset="55%" stop-color="#0B1437"/>
+  <stop offset="100%" stop-color="#080F2B"/>
+</linearGradient>
+<linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#EE4242"/>
+  <stop offset="100%" stop-color="#CC262E"/>
+</linearGradient>
+<linearGradient id="gCrimson" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#BA2230"/>
+  <stop offset="100%" stop-color="#8C1420"/>
+</linearGradient>
+<linearGradient id="gBlue" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#2960DB"/>
+  <stop offset="100%" stop-color="#1942A3"/>
+</linearGradient>
+</defs><rect x="10" y="11" width="474" height="270" rx="22" fill="#050A1F" opacity=".55"/><rect x="6" y="6" width="474" height="270" rx="22" fill="url(#gNavy)" stroke="#050A1F" stroke-width="3.5"/><rect x="6" y="6" width="474" height="270" rx="22" fill="url(#fab)"/><rect class="run" x="15" y="15" width="456" height="252" rx="15" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="11 9" stroke-linecap="round"/><path d="M476.0 12.0L476.0 122.0M476.0 12.0L433.9 113.6M476.0 12.0L398.2 89.8M476.0 12.0L374.4 54.1M476.0 12.0L366.0 12.0M476.0 37.3Q471.8 33.3 466.3 35.4Q463.9 30.1 458.1 29.9Q457.9 24.1 452.6 21.7Q454.7 16.2 450.7 12.0M476.0 62.6Q467.5 54.7 456.6 58.7Q451.8 48.2 440.2 47.8Q439.8 36.2 429.3 31.4Q433.3 20.5 425.4 12.0M476.0 87.9Q463.3 76.0 447.0 82.1Q439.8 66.2 422.4 65.6Q421.8 48.2 405.9 41.0Q412.0 24.7 400.1 12.0M476.0 113.1Q459.0 97.3 437.3 105.4Q427.7 84.3 404.5 83.5Q403.7 60.3 382.6 50.7Q390.7 29.0 374.9 12.0" fill="none" stroke="#FFF4E0" stroke-opacity="0.25" stroke-width="1.35" stroke-linecap="round"/><rect x="26" y="26" width="157.2" height="28" rx="8" fill="url(#gBlue)" stroke="#050A1F" stroke-width="2.5"/><text x="104.6" y="44.5" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="bold" fill="#FFF4E0">PROGRAMMING LANG</text><rect x="352.8" y="26" width="103.2" height="28" rx="14" fill="#070D26" stroke="#FFD166" stroke-width="1.8"/><text x="404.4" y="44.5" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="bold" fill="#FFD166">★ 3 STARS</text><text x="28" y="92" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="28" font-weight="900" fill="#FFF4E0">CodeKotha</text><text x="28" y="117" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="15.5" font-weight="bold" fill="#8FB4FF">Bengali-Based Programming Language in C++</text><line x1="28" y1="130" x2="454" y2="130" stroke="#FFF4E0" stroke-opacity=".18" stroke-width="1.5" stroke-dasharray="6 5"/><text x="28" y="156" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="15.5" fill="#C7D6F5">Write and execute code naturally in Bangla —</text><text x="28" y="179" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="15.5" fill="#C7D6F5">custom lexer, parser &amp; runtime built in C++.</text><rect x="28.0" y="198" width="72.0" height="28" rx="8" fill="#152459" stroke="#1F4FBF" stroke-width="1.5"/><text x="64.0" y="216.5" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.8" font-weight="bold" fill="#FFF4E0">C++</text><rect x="108.0" y="198" width="87.6" height="28" rx="8" fill="#152459" stroke="#1F4FBF" stroke-width="1.5"/><text x="151.8" y="216.5" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.8" font-weight="bold" fill="#FFF4E0">Compiler</text><rect x="203.6" y="198" width="104.0" height="28" rx="8" fill="#152459" stroke="#1F4FBF" stroke-width="1.5"/><text x="255.6" y="216.5" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.8" font-weight="bold" fill="#FFF4E0">Bangla DSL</text><rect x="315.6" y="198" width="72.0" height="28" rx="8" fill="#152459" stroke="#1F4FBF" stroke-width="1.5"/><text x="351.6" y="216.5" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.8" font-weight="bold" fill="#FFF4E0">OSS</text><text x="454" y="252" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="bold" fill="#FFD166">EXPLORE REPOSITORY →</text></svg>

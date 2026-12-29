@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="88" viewBox="0 0 1000 88" role="img" aria-label="FEATURED PROJECTS"><style>
+.run{animation:run 3.2s linear infinite}
+@keyframes run{to{stroke-dashoffset:-40}}
+.run-slow{animation:run 5.5s linear infinite}
+.sway{animation:sway 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.bob{animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.bob2{animation:bob2 3.8s ease-in-out infinite}
+@keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.blink{animation:blink 4.4s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+.pulse{animation:pulse 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs>
+<pattern id="fab" width="8" height="8" patternUnits="userSpaceOnUse">
+  <path d="M0 2H8M0 6H8" stroke="#fff" stroke-opacity=".045"/>
+  <path d="M2 0V8M6 0V8" stroke="#000" stroke-opacity=".085"/>
+</pattern>
+<linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#111F52"/>
+  <stop offset="55%" stop-color="#0B1437"/>
+  <stop offset="100%" stop-color="#080F2B"/>
+</linearGradient>
+<linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#EE4242"/>
+  <stop offset="100%" stop-color="#CC262E"/>
+</linearGradient>
+<linearGradient id="gCrimson" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#BA2230"/>
+  <stop offset="100%" stop-color="#8C1420"/>
+</linearGradient>
+<linearGradient id="gBlue" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#2960DB"/>
+  <stop offset="100%" stop-color="#1942A3"/>
+</linearGradient>
+</defs><path class="run" d="M12 44C115 16 185 72 260 44M740 44C815 16 885 72 988 44" fill="none" stroke="#1F4FBF" stroke-width="4" stroke-dasharray="12 9" stroke-linecap="round"/><rect x="244" y="15" width="520" height="66" rx="18" fill="#050A1F" opacity=".55"/><rect x="240" y="10" width="520" height="66" rx="18" fill="url(#gRed)" stroke="#050A1F" stroke-width="3.5"/><rect x="240" y="10" width="520" height="66" rx="18" fill="url(#fab)"/><rect class="run" x="248" y="18" width="504" height="50" rx="12" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="11 9" stroke-linecap="round"/><circle cx="240" cy="43" r="15" fill="#1F4FBF" stroke="#050A1F" stroke-width="3"/><circle cx="240" cy="43" r="10.2" fill="none" stroke="#050A1F" stroke-opacity=".35" stroke-width="1.8"/><path d="M235.2 38.2L244.8 47.8M244.8 38.2L235.2 47.8" stroke="#FFF4E0" stroke-width="2.4" stroke-linecap="round"/><circle cx="760" cy="43" r="15" fill="#1F4FBF" stroke="#050A1F" stroke-width="3"/><circle cx="760" cy="43" r="10.2" fill="none" stroke="#050A1F" stroke-opacity=".35" stroke-width="1.8"/><path d="M755.2 38.2L764.8 47.8M764.8 38.2L755.2 47.8" stroke="#FFF4E0" stroke-width="2.4" stroke-linecap="round"/><text x="500" y="53" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="27" font-weight="900" letter-spacing="2" fill="#FFF4E0">FEATURED PROJECTS</text></svg>

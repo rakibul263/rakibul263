@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="174" viewBox="0 0 1000 174" role="img" aria-label="Engineering Philosophy Quote"><style>
+.run{animation:run 3.2s linear infinite}
+@keyframes run{to{stroke-dashoffset:-40}}
+.run-slow{animation:run 5.5s linear infinite}
+.sway{animation:sway 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.bob{animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.bob2{animation:bob2 3.8s ease-in-out infinite}
+@keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.blink{animation:blink 4.4s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+.pulse{animation:pulse 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs>
+<pattern id="fab" width="8" height="8" patternUnits="userSpaceOnUse">
+  <path d="M0 2H8M0 6H8" stroke="#fff" stroke-opacity=".045"/>
+  <path d="M2 0V8M6 0V8" stroke="#000" stroke-opacity=".085"/>
+</pattern>
+<linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#111F52"/>
+  <stop offset="55%" stop-color="#0B1437"/>
+  <stop offset="100%" stop-color="#080F2B"/>
+</linearGradient>
+<linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#EE4242"/>
+  <stop offset="100%" stop-color="#CC262E"/>
+</linearGradient>
+<linearGradient id="gCrimson" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#BA2230"/>
+  <stop offset="100%" stop-color="#8C1420"/>
+</linearGradient>
+<linearGradient id="gBlue" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#2960DB"/>
+  <stop offset="100%" stop-color="#1942A3"/>
+</linearGradient>
+</defs><rect x="12" y="11" width="984" height="158" rx="24" fill="#050A1F" opacity=".55"/><rect x="8" y="6" width="984" height="158" rx="24" fill="url(#gNavy)" stroke="#050A1F" stroke-width="3.5"/><rect x="8" y="6" width="984" height="158" rx="24" fill="url(#fab)"/><rect class="run" x="18" y="16" width="964" height="138" rx="16" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="12 10" stroke-linecap="round"/><path d="M18.0 16.0L113.0 16.0M18.0 16.0L105.8 52.4M18.0 16.0L85.2 83.2M18.0 16.0L54.4 103.8M18.0 16.0L18.0 111.0M39.8 16.0Q36.4 19.7 38.2 24.4Q33.6 26.4 33.4 31.4Q28.4 31.6 26.4 36.2Q21.7 34.4 18.0 37.8M61.7 16.0Q54.8 23.3 58.4 32.7Q49.2 36.9 48.9 46.9Q38.9 47.2 34.7 56.4Q25.3 52.8 18.0 59.7M83.5 16.0Q73.3 27.0 78.5 41.1Q64.8 47.3 64.3 62.3Q49.3 62.8 43.1 76.5Q29.0 71.3 18.0 81.5M105.4 16.0Q91.7 30.7 98.7 49.4Q80.5 57.7 79.8 77.8Q59.7 78.5 51.4 96.7Q32.7 89.7 18.0 103.4" fill="none" stroke="#FFF4E0" stroke-opacity="0.32" stroke-width="1.35" stroke-linecap="round"/><path d="M982.0 154.0L887.0 154.0M982.0 154.0L894.2 117.6M982.0 154.0L914.8 86.8M982.0 154.0L945.6 66.2M982.0 154.0L982.0 59.0M960.2 154.0Q963.6 150.3 961.8 145.6Q966.4 143.6 966.6 138.6Q971.6 138.4 973.6 133.8Q978.3 135.6 982.0 132.2M938.3 154.0Q945.2 146.7 941.6 137.3Q950.8 133.1 951.1 123.1Q961.1 122.8 965.3 113.6Q974.7 117.2 982.0 110.3M916.5 154.0Q926.7 143.0 921.5 128.9Q935.2 122.7 935.7 107.7Q950.7 107.2 956.9 93.5Q971.0 98.7 982.0 88.5M894.6 154.0Q908.3 139.3 901.3 120.6Q919.5 112.3 920.2 92.2Q940.3 91.5 948.6 73.3Q967.3 80.3 982.0 66.6" fill="none" stroke="#FFF4E0" stroke-opacity="0.32" stroke-width="1.35" stroke-linecap="round"/><text x="58" y="80" font-family="Georgia,serif" font-size="68" font-weight="bold" fill="#E23636" opacity=".55">“</text><text x="500" y="78" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="25" font-weight="900" fill="#FFF4E0">"I don't just write code — I build systems that solve real problems."</text><text x="500" y="118" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15.5" font-weight="bold" fill="#8FB4FF">— Md. Rakibul Hasan (Shuvo)  •  Build → Break → Optimize → Ship</text></svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="62" viewBox="0 0 230 62" role="img" aria-label="LeetCode"><style>
+.run{animation:run 3.2s linear infinite}
+@keyframes run{to{stroke-dashoffset:-40}}
+.run-slow{animation:run 5.5s linear infinite}
+.sway{animation:sway 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.bob{animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.bob2{animation:bob2 3.8s ease-in-out infinite}
+@keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.blink{animation:blink 4.4s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+.pulse{animation:pulse 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs>
+<pattern id="fab" width="8" height="8" patternUnits="userSpaceOnUse">
+  <path d="M0 2H8M0 6H8" stroke="#fff" stroke-opacity=".045"/>
+  <path d="M2 0V8M6 0V8" stroke="#000" stroke-opacity=".085"/>
+</pattern>
+<linearGradient id="gNavy" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#111F52"/>
+  <stop offset="55%" stop-color="#0B1437"/>
+  <stop offset="100%" stop-color="#080F2B"/>
+</linearGradient>
+<linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#EE4242"/>
+  <stop offset="100%" stop-color="#CC262E"/>
+</linearGradient>
+<linearGradient id="gCrimson" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#BA2230"/>
+  <stop offset="100%" stop-color="#8C1420"/>
+</linearGradient>
+<linearGradient id="gBlue" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#2960DB"/>
+  <stop offset="100%" stop-color="#1942A3"/>
+</linearGradient>
+</defs><rect x="8" y="9" width="218" height="52" rx="15" fill="#050A1F" opacity=".55"/><rect x="4" y="4" width="218" height="52" rx="15" fill="url(#gBlue)" stroke="#050A1F" stroke-width="3.5"/><rect x="4" y="4" width="218" height="52" rx="15" fill="url(#fab)"/><rect class="run" x="10" y="10" width="206" height="40" rx="11" fill="none" stroke="#FFF4E0" stroke-opacity="1" stroke-width="2.2" stroke-dasharray="9 7" stroke-linecap="round"/><path d="M38 22L32 30L38 38M46 22L52 30L46 38" fill="none" stroke="#FFD166" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="128" y="37" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="19.5" font-weight="900" fill="#FFF4E0">LeetCode</text></svg>
